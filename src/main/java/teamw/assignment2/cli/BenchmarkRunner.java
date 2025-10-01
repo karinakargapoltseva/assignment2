@@ -14,7 +14,7 @@ public class BenchmarkRunner {
                 new InsertionSort()
         };
 
-        int[] sizes = new int[] {100, 1000, 5000, 10000};
+        int[] sizes = new int[] {100, 1000, 10000, 100000};
         int repeats = 3;
 
         try (FileWriter fw = new FileWriter("results_assignment2.csv")) {
